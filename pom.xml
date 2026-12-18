@@ -20,7 +20,7 @@
         <youtube-source.version>f45bbb7aebfcbc1c553769e04af6cd43afa8b7c3-SNAPSHOT</youtube-source.version>
         <commons-validator.version>1.11.0</commons-validator.version>
         <commons-lang3.version>3.22.0</commons-lang3.version>
-        <jdave.version>0.1.8</jdave.version>
+        <jdave.version>0.1.9</jdave.version>
 
         <assertj-core.version>3.27.7</assertj-core.version>
         <mockito-core.version>5.25.0</mockito-core.version>
